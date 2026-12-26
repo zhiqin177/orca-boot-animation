@@ -1,0 +1,27 @@
+# Generated application, build caches and local recovery copies
+/build/
+/.build/
+/backups/
+/render_intro
+/debug/
+*.app/
+*.dSYM/
+*.zip
+*.log
+*.tmp
+
+# Local macOS and Xcode files
+.DS_Store
+._*
+xcuserdata/
+*.xcuserstate
+
+# Local configuration, signing identities and audio continuation files
+.env
+.env.*
+*.p12
+*.p8
+*.pem
+*.key
+*.dat
+*.latents
